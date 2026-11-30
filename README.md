@@ -14,7 +14,7 @@ Os links desta tabela apontam para as cópias e documentos locais deste reposit�
 
 | Aula | Atividade / projeto | Código e documentação local | Publicação |
 | :--- | :--- | :--- | :--- |
-| **Aula 01** | Atividade 01 — Jogo de Adivinhação (Vanilla JS) | [Aplicação e README](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_01_VanillaJS/>) | URL registrada: [Vercel](https://senai-projeto-vanilla-js-rho.vercel.app/); revalidar |
+| **Aula 01** | Atividade 01 — Jogo de Adivinhação (Vanilla JS) | [Aplicação e README](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_01_VanillaJS/>) | URL registrada: [Vercel](https://senai-projeto-vanilla-js-rho.vercel.app/);
 | **Aula 01** | Atividade 02 — Relatório técnico sobre React | [PDF, fonte HTML e README](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_02_Relatorio_React/>) | Não se aplica |
 | **Aula 02** | Atividade 01 — Projeto React com Phaser | [Projeto e instruções](<Aula_02_Configuração do Ambiente de Desenvolvimento/Atividade_01_Projeto_React/>) | URL registrada: [Vercel](https://projeto-react-01-three.vercel.app/); revalidar |
 | **Aula 03** | Projeto 02 — Atendimento hospitalar com Vue | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_02_Vue/>) | Deploy da versão local pendente; URL antiga é de template |
