@@ -14,9 +14,9 @@ Os links desta tabela apontam para as cópias e documentos locais deste reposit�
 
 | Aula | Atividade / projeto | Código e documentação local | Publicação |
 | :--- | :--- | :--- | :--- |
-| **Aula 01** | Atividade 01 — Jogo de Adivinhação (Vanilla JS) | [Aplicação e README](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_01_VanillaJS/>) | URL registrada: [Vercel](https://senai-projeto-vanilla-js-rho.vercel.app/);
+| **Aula 01** | Atividade 01 — Jogo de Adivinhação (Vanilla JS) | [Aplicação e README](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_01_VanillaJS/>) | URL registrada: [Vercel](https://senai-projeto-vanilla-js-rho.vercel.app/) |
 | **Aula 01** | Atividade 02 — Relatório técnico sobre React | [PDF, fonte HTML e README](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_02_Relatorio_React/>) | Não se aplica |
-| **Aula 02** | Atividade 01 — Projeto React com Phaser | [Projeto e instruções](<Aula_02_Configuração do Ambiente de Desenvolvimento/Atividade_01_Projeto_React/>) | URL registrada: [Vercel](https://projeto-react-01-three.vercel.app/); revalidar |
+| **Aula 02** | Atividade 01 — Estética Academy (Quiz educacional React) | [Projeto e instruções](<Aula_02_Configuração do Ambiente de Desenvolvimento/Atividade_01_Projeto_React/>) | [Vercel](https://projeto-react-01-three.vercel.app/) |
 | **Aula 03** | Projeto 02 — Atendimento hospitalar com Vue | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_02_Vue/>) | Deploy da versão local pendente; URL antiga é de template |
 | **Aula 03** | Projeto 03 — Atendimento hospitalar com Angular | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_03_Angular/>) | Deploy da versão local pendente; URL antiga é de dashboard |
 | **Aula 03** | Projeto 04 — Atendimento hospitalar com Next.js | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_04_Nextjs/>) | Deploy da versão local pendente; URL antiga é de template |
@@ -37,7 +37,7 @@ Os endereços abaixo estão registrados nos READMEs locais; não foram revalidad
 | Aplicação | Repositório | Pasta local | Deploy registrado |
 | :--- | :--- | :--- | :--- |
 | Jogo de Adivinhação | [biancaciriloads/senai-projeto-vanilla-js](https://github.com/biancaciriloads/senai-projeto-vanilla-js) | [Aula 01](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_01_VanillaJS/>) | [Vercel](https://senai-projeto-vanilla-js-rho.vercel.app/) |
-| Projeto React com Phaser | [biancaciriloads/projeto-react-01](https://github.com/biancaciriloads/projeto-react-01) | [Aula 02](<Aula_02_Configuração do Ambiente de Desenvolvimento/Atividade_01_Projeto_React/>) | [Vercel](https://projeto-react-01-three.vercel.app/) |
+| Estética Academy (Quiz) | [biancaciriloads/projeto-react-01](https://github.com/biancaciriloads/projeto-react-01) | [Aula 02](<Aula_02_Configuração do Ambiente de Desenvolvimento/Atividade_01_Projeto_React/>) | [Vercel](https://projeto-react-01-three.vercel.app/) |
 | Projeto Integrador SGA (externo) | [edilainesolde/SGA](https://github.com/edilainesolde/SGA) | [Documentação local](<Aula_06_Projetos_Front-end/Projeto_Integrador_SGA/>) | [Vercel](https://sga-iota.vercel.app/) — não é deploy desta cópia |
 | Hackathon — Mesa Circular | [biancaciriloads/senai-framework-frontend](https://github.com/biancaciriloads/senai-framework-frontend) · Referência: [guibuenoc/hackthon-frameworks](https://github.com/guibuenoc/hackthon-frameworks) | [Hackathon_Conecta_Sobras](<Hackathon_Conecta_Sobras/>) | [Vercel](https://hackathon-conecta-sobras.vercel.app) |
 

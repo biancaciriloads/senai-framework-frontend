@@ -24,19 +24,20 @@ Configurar o ambiente completo de desenvolvimento front-end: versionamento (Git/
 
 ```
 Aula_02_Configuração do Ambiente de Desenvolvimento/
-├── Atividade_01_Projeto_React/      # Projeto React com Phaser (jogo 2D)
+├── Atividade_01_Projeto_React/      # Estética Academy — Plataforma educacional de quiz (React + CRA)
 │   ├── src/
-│   │   ├── components/              # Interface React
-│   │   ├── game/                    # Cenas e lógica Phaser
-│   │   ├── store/                   # Estado da sessão do jogo
-│   │   ├── hooks/                   # Hooks customizados
-│   │   ├── services/                # Serviços (storage, audio)
-│   │   ├── App.jsx / App.css
+│   │   ├── components/              # Componentes reutilizáveis (UI, AnswerKey)
+│   │   ├── data/                    # Bancos de perguntas por nível e referências
+│   │   ├── domain/                  # Regras do quiz, pontuação, validação de certificado
+│   │   ├── hooks/                   # Hooks customizados (usePersistentQuiz)
+│   │   ├── pages/                   # Telas da plataforma (Home, Quiz, Results, Certificate)
+│   │   ├── services/                # Persistência local (localStorage), geração PDF
+│   │   ├── App.js / App.css
 │   │   ├── index.js / index.css
-│   │   └── theme.css / global.css
-│   ├── public/assets/               # Imagens e recursos visuais
+│   │   └── setupTests.js
+│   ├── public/
 │   ├── package.json / package-lock.json
-│   └── README.md
+│   └── .gitignore
 ├── Resumo_Aula02.md                 # Resumo detalhado da aula
 └── Aula 02 - Configuração do Ambiente de Desenvolvimento.pdf  # Slides da aula
 ```
@@ -58,11 +59,34 @@ Aula_02_Configuração do Ambiente de Desenvolvimento/
 
 ---
 
+## Projeto da Atividade 01 — Estética Academy
+
+**Descrição:** Plataforma web educacional de Biomedicina Estética com quiz de múltipla escolha, gabarito comentado com referências científicas e certificado educacional em PDF para aprovados.
+
+**Funcionalidades principais:**
+- 35 questões em três níveis (10 fáceis, 10 intermediárias, 15 difíceis) com embaralhamento
+- Progresso sequencial salvo no `localStorage` do navegador (retomada de tentativa)
+- Resultado geral e por nível; critério de aprovação: ≥ 25 acertos
+- Certificado educacional em PDF A4 horizontal gerado localmente (`jspdf`)
+- Interface responsiva, sem backend/sincronização — dados ficam no navegador
+
+**Stack:** React 19 + Create React App (via `react-scripts`), `jspdf` para PDF, testes com Jest/RTL
+
+**Execução local:**
+```bash
+npm install
+npm start          # http://localhost:3000
+npm test           # testes unitários
+npm run build      # build de produção em build/
+```
+
+---
+
 ## Status / Observações
-- **Atividade 01:** Deploy registrado em `https://projeto-react-01-three.vercel.app/` (revalidar)
-- **Repositório de origem:** [biancaciriloads/projeto-react-01](https://github.com/biancaciriloads/projeto-react-01) (commit `5b6cd48`)
+- **Atividade 01:** Deploy confirmado em `https://projeto-react-01-three.vercel.app/`
+- **Repositório de origem:** [biancaciriloads/projeto-react-01](https://github.com/biancaciriloads/projeto-react-01) (branch `master`, sincronizado)
 - **Resumo da aula:** Disponível em `Resumo_Aula02.md`
-- **Stack do projeto:** React 19 + Phaser 4, Create React App (`npm start` em `localhost:3000`)
+- **Stack do projeto:** React 19 + Create React App (`npm start` em `localhost:3000`)
 
 ---
 
