@@ -73,12 +73,16 @@ Consulte também o [Glossário](./GLOSSARIO.md) e o [README do Hackathon](<Hacka
 | :--- | :--- |
 | **Aula 01** | [Resumo](<Aula_01_Apresentação da Disciplina e Contextualização/Resumo_Aula_01.md>) · [Apresentação em PDF](<Aula_01_Apresentação da Disciplina e Contextualização/Aula 01 - Apresentação da Disciplina e Contextualização.pdf>) · [Material complementar sobre Tailwind](<Aula_01_Apresentação da Disciplina e Contextualização/Tailwind.pdf>) |
 | **Aula 02** | [Resumo](<Aula_02_Configuração do Ambiente de Desenvolvimento/Resumo_Aula02.md>) · [Apresentação em PDF](<Aula_02_Configuração do Ambiente de Desenvolvimento/Aula 02 - Configuração do Ambiente de Desenvolvimento.pdf>) |
-| **Aula 03** | [Resumo da aula](<Aula_03_Projetos com Frameworks Front-end/Resumo_Aula_03>) · [Apresentação em PDF](<Aula_03_Projetos com Frameworks Front-end/Aula 03 - Projetos com Frameworks Front-end.pdf>) |
+| **Aula 03** | [Apresentação em PDF](<Aula_03_Projetos com Frameworks Front-end/Aula 03 - Projetos com Frameworks Front-end.pdf>) |
 | **Aula 04** | [Resumo](<Aula_04_Consumindo APIs no Front-end/Resumo_Aula_04.md>) · [Apresentação em PDF](<Aula_04_Consumindo APIs no Front-end/Aula 04 - Consumindo APIs no Front-end.pdf>) |
 | **Aula 05** | [Resumo](<Aula_05_Consumindo APIs no Front-end/Resumo_Aula_05.md>) · [Apresentação em PDF](<Aula_05_Consumindo APIs no Front-end/Aula 05 - Criando APIs para o Front-end.pdf>) |
+| **Aula 06** | [Resumo](<Aula_06_Projetos_Front-end/Resumo_Aula_06.md>) |
+| **Aula 07** | [Resumo](<Aula_07_Frameworks_CSS/Resumo_Aula_07.md>) |
+| **Aula 08** | [Resumo](<Aula_08_Projeto_React/Resumo_Aula_08.md>) · [README do projeto](<Aula_08_Projeto_React/README.md>) |
+| **Aula 09** | [Resumo](<Aula_09_Projeto_React_02/Resumo_Aula_09.md>) · [README do projeto](<Aula_09_Projeto_React_02/README.md>) |
 | **Disciplina** | [Plano de Ensino em PDF](<Plano de Ensino/Plano de Ensino - Frameworks Front-end.pdf>) |
 
-**Escopo atual:** o material oficial disponível neste workspace vai até a Aula 09; todas as entregas locais indexadas acima apontam para as pastas mantidas no repositório. Planejamento e relatórios não precisam de deploy. Os links remotos serão preenchidos após publicação manual.
+**Escopo atual:** o material oficial disponível neste workspace vai até a Aula 09. As Aulas 01–05 possuem resumo e PDF da apresentação; a Aula 03 possui apenas o PDF da apresentação (sem resumo local); as Aulas 06 e 07 possuem apenas resumo local; as Aulas 08 e 09 possuem resumo e README do projeto. Planejamento e relatórios não precisam de deploy. Os links remotos serão preenchidos após publicação manual.
 
 ---
 
