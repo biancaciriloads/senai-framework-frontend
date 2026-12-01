@@ -17,9 +17,9 @@ Os links desta tabela apontam para as cópias e documentos locais deste reposit�
 | **Aula 01** | Atividade 01 — Jogo de Adivinhação (Vanilla JS) | [Aplicação e README](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_01_VanillaJS/>) | [Vercel](https://senai-projeto-vanilla-js-rho.vercel.app/) |
 | **Aula 01** | Atividade 02 — Relatório técnico sobre React | [PDF, fonte HTML e README](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_02_Relatorio_React/>) | Não se aplica |
 | **Aula 02** | Atividade 01 — Estética Academy (Quiz educacional React) | [Projeto e instruções](<Aula_02_Configuração do Ambiente de Desenvolvimento/Atividade_01_Projeto_React/>) | [Vercel](https://projeto-react-01-three.vercel.app/) |
-| **Aula 03** | Projeto 02 — Atendimento hospitalar com Vue | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_02_Vue/>) | Deploy da versão local pendente; URL antiga é de template |
-| **Aula 03** | Projeto 03 — Atendimento hospitalar com Angular | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_03_Angular/>) | Deploy da versão local pendente; URL antiga é de dashboard |
-| **Aula 03** | Projeto 04 — Atendimento hospitalar com Next.js | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_04_Nextjs/>) | Deploy da versão local pendente; URL antiga é de template |
+| **Aula 03** | Projeto 02 — Atendimento hospitalar com Vue | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_02_Vue/>) | Deploy realizado por membro do grupo |
+| **Aula 03** | Projeto 03 — Atendimento hospitalar com Angular | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_03_Angular/>) | Deploy realizado por membro do grupo |
+| **Aula 03** | Projeto 04 — Atendimento hospitalar com Next.js | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_04_Nextjs/>) | Deploy realizado por membro do grupo |
 | **Aula 04** | Atividade 01 — Pesquisa de aplicações que consomem APIs | [Pesquisa em Markdown](<Aula_04_Consumindo APIs no Front-end/Atividade_01.md>) | Não se aplica |
 | **Aula 04** | Atividade 02 — Relógio com API e frontend React | [API, frontend, testes, evidências e instruções](<Aula_04_Consumindo APIs no Front-end/Atividade_02/>) | Frontend: [Vercel](https://relogiofrontend.vercel.app) |
 | **Aula 05** | Gerenciador de Notas — API Express e frontend React | [Código, testes e instruções](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/>) | Frontend: [Vercel](https://projetonotasfront.vercel.app) |
@@ -29,6 +29,8 @@ Os links desta tabela apontam para as cópias e documentos locais deste reposit�
 | **Aula 08** | Projeto React — PixelPlay | [Código e README](<Aula_08_Projeto_React/>) | [Vercel](https://aula-08-projetoreact.vercel.app) |
 | **Aula 09** | Projeto React 02 — Mural Descobertas | [Código e README](<Aula_09_Projeto_React_02/>) | [Vercel](https://aula-09-projeto-react-02-sigma.vercel.app) |
 | **Hackathon** | Mesa Circular — compartilhamento comunitário de alimentos | [Aplicação e roteiro](<Hackathon_Conecta_Sobras/>) · [README](<Hackathon_Conecta_Sobras/README.md>) | [Vercel](https://hackathon-conecta-sobras.vercel.app) |
+
+> **Nota sobre os projetos colaborativos da Aula 03:** Os projetos Vue, Angular e Next.js da Aula 03 foram desenvolvidos em equipe e publicados na Vercel pelo integrante responsável pelo repositório original do grupo. As cópias locais neste repositório servem como referência e documentação.
 
 ### Links de publicação encontrados
 
@@ -45,9 +47,6 @@ Os endereços abaixo estão registrados nos READMEs locais; não foram revalidad
 
 | Aplicação/serviço | Pasta local | Plataforma indicada | URL |
 | :--- | :--- | :--- | :--- |
-| Painel atual Vue | [Projeto_02_Vue](<Aula_03_Projetos com Frameworks Front-end/Projeto_02_Vue/>) | Vercel | inserir após deploy |
-| Painel atual Angular | [Projeto_03_Angular](<Aula_03_Projetos com Frameworks Front-end/Projeto_03_Angular/>) | Vercel | inserir após deploy |
-| Painel atual Next.js | [Projeto_04_Nextjs](<Aula_03_Projetos com Frameworks Front-end/Projeto_04_Nextjs/>) | Vercel | inserir após deploy |
 | API do Relógio | [Relogio_API](<Aula_04_Consumindo APIs no Front-end/Atividade_02/Relogio_API/>) | Render | inserir após deploy |
 | Frontend do Relógio | [Relogio_Frontend](<Aula_04_Consumindo APIs no Front-end/Atividade_02/Relogio_Frontend/>) | Vercel | [https://relogiofrontend.vercel.app](https://relogiofrontend.vercel.app) |
 | API do Gerenciador de Notas | [projeto_notas_api](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_api/>) | Render | inserir após deploy |
@@ -233,4 +232,4 @@ Utilização do Postman para testes manuais, organização de coleções de requ
 ---
 
 ## 🚀 Conclusão e Entrega das Atividades
-Os deploys das atividades das Aulas 04 (Relógio Frontend), 05 (Projeto Notas Frontend), 07 (Atividade 02 Tailwind), 08 (PixelPlay), 09 (Mural Descobertas) e Hackathon (Mesa Circular) foram realizados na Vercel. Os links estão registrados nas tabelas acima e nos READMEs das respectivas atividades. As APIs (Render) e os projetos Vue/Angular/Next.js da Aula 03 e a Atividade 01 da Aula 07 (Box Model/Flexbox) permanecem com deploy pendente.
+Os deploys das atividades das Aulas 03 (Projetos Vue, Angular e Next.js — publicados por membro do grupo), 04 (Relógio Frontend), 05 (Projeto Notas Frontend), 07 (Atividade 02 Tailwind), 08 (PixelPlay), 09 (Mural Descobertas) e Hackathon (Mesa Circular) foram realizados na Vercel. Os links estão registrados nas tabelas acima e nos READMEs das respectivas atividades. As APIs (Render) e a Atividade 01 da Aula 07 (Box Model/Flexbox) permanecem com deploy pendente.
