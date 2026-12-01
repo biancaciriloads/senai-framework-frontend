@@ -47,15 +47,17 @@ Os endereços abaixo estão registrados nos READMEs locais; não foram revalidad
 
 | Aplicação/serviço | Pasta local | Plataforma indicada | URL |
 | :--- | :--- | :--- | :--- |
-| API do Relógio | [Relogio_API](<Aula_04_Consumindo APIs no Front-end/Atividade_02/Relogio_API/>) | Render | inserir após deploy |
+| API do Relógio | [Relogio_API](<Aula_04_Consumindo APIs no Front-end/Atividade_02/Relogio_API/>) | Render | [https://relogio-api.onrender.com](https://relogio-api.onrender.com) (variável front-end: `VITE_CLOCK_API_URL`) |
 | Frontend do Relógio | [Relogio_Frontend](<Aula_04_Consumindo APIs no Front-end/Atividade_02/Relogio_Frontend/>) | Vercel | [https://relogiofrontend.vercel.app](https://relogiofrontend.vercel.app) |
-| API do Gerenciador de Notas | [projeto_notas_api](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_api/>) | Render | inserir após deploy |
+| API do Gerenciador de Notas | [projeto_notas_api](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_api/>) | Render | [https://projeto-notas-api-vqvg.onrender.com](https://projeto-notas-api-vqvg.onrender.com) (variável front-end: `VITE_API_URL`) |
 | Frontend do Gerenciador de Notas | [projeto_notas_front](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_front/>) | Vercel | [https://projetonotasfront.vercel.app](https://projetonotasfront.vercel.app) |
 | Página Box Model/Flexbox | [Atividade_01_Box_Model_Flexbox](<Aula_07_Frameworks_CSS/Atividade_01_Box_Model_Flexbox/>) | Vercel | inserir após deploy |
 | Agenda Atende+ com Tailwind | [Atividade_02_Tailwind](<Aula_07_Frameworks_CSS/Atividade_02_Tailwind/>) | Vercel | [https://atividade-02-tailwind.vercel.app](https://atividade-02-tailwind.vercel.app) |
 | PixelPlay | [Aula_08_Projeto_React](<Aula_08_Projeto_React/>) | Vercel | [https://aula-08-projetoreact.vercel.app](https://aula-08-projetoreact.vercel.app) |
 | Mural Descobertas | [Aula_09_Projeto_React_02](<Aula_09_Projeto_React_02/>) | Vercel | [https://aula-09-projeto-react-02-sigma.vercel.app](https://aula-09-projeto-react-02-sigma.vercel.app) |
 | Hackathon — Mesa Circular | [Aplicação React/Vite SPA](<Hackathon_Conecta_Sobras/>) | Vercel | [https://hackathon-conecta-sobras.vercel.app](https://hackathon-conecta-sobras.vercel.app) |
+
+> **Observação sobre as APIs no Render (plano gratuito):** As instâncias podem hibernar por inatividade. A primeira requisição após um período ocioso pode demorar cerca de 50 segundos ou mais para responder (cold start).
 
 Os deploys pendentes identificados estão listados na tabela acima.
 
@@ -147,6 +149,7 @@ Padrão **`MAJOR.MINOR.PATCH`**:
 ### Atividades documentadas
 - [Atividade 01: pesquisa de projetos que consomem APIs](<Aula_04_Consumindo APIs no Front-end/Atividade_01.md>)
 - [Atividade 02: API de data e hora com frontend React](<Aula_04_Consumindo APIs no Front-end/Atividade_02/>)
+- API do Relógio (Render): [https://relogio-api.onrender.com](https://relogio-api.onrender.com)
 - Frontend do Relógio deployado: [https://relogiofrontend.vercel.app](https://relogiofrontend.vercel.app)
 
 ### 1. Conceitos de API e Protocolo HTTP
@@ -181,6 +184,7 @@ app.listen(3000, () => console.log('Servidor rodando na porta 3000'));
 
 ### Atividade documentada
 - [Gerenciador de notas: API Express, frontend React, testes e collection Postman](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/>)
+- API do Gerenciador de Notas (Render): [https://projeto-notas-api-vqvg.onrender.com](https://projeto-notas-api-vqvg.onrender.com)
 - Frontend deployado: [https://projetonotasfront.vercel.app](https://projetonotasfront.vercel.app)
 
 ### 1. Implementando um CRUD Completo
@@ -232,4 +236,4 @@ Utilização do Postman para testes manuais, organização de coleções de requ
 ---
 
 ## 🚀 Conclusão e Entrega das Atividades
-Os deploys das atividades das Aulas 03 (Projetos Vue, Angular e Next.js — publicados por membro do grupo), 04 (Relógio Frontend), 05 (Projeto Notas Frontend), 07 (Atividade 02 Tailwind), 08 (PixelPlay), 09 (Mural Descobertas) e Hackathon (Mesa Circular) foram realizados na Vercel. Os links estão registrados nas tabelas acima e nos READMEs das respectivas atividades. As APIs (Render) e a Atividade 01 da Aula 07 (Box Model/Flexbox) permanecem com deploy pendente.
+Os deploys das atividades das Aulas 03 (Projetos Vue, Angular e Next.js — publicados por membro do grupo), 04 (Relógio API no Render e Frontend na Vercel), 05 (API de Notas no Render e Frontend na Vercel), 07 (Atividade 02 Tailwind), 08 (PixelPlay), 09 (Mural Descobertas) e Hackathon (Mesa Circular) foram realizados. Os links estão registrados nas tabelas acima e nos READMEs das respectivas atividades. Apenas a Atividade 01 da Aula 07 (Box Model/Flexbox) permanece com deploy pendente.
