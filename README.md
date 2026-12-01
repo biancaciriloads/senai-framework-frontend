@@ -24,7 +24,7 @@ Os links desta tabela apontam para as cópias e documentos locais deste reposit�
 | **Aula 04** | Atividade 02 — Relógio com API e frontend React | [API, frontend, testes, evidências e instruções](<Aula_04_Consumindo APIs no Front-end/Atividade_02/>) | Frontend: [Vercel](https://relogiofrontend.vercel.app) |
 | **Aula 05** | Gerenciador de Notas — API Express e frontend React | [Código, testes e instruções](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/>) | Frontend: [Vercel](https://projetonotasfront.vercel.app) |
 | **Aula 06** | Projeto Integrador — análise de gestão do SGA | [Documentação local da inspeção SGA](<Aula_06_Projetos_Front-end/Projeto_Integrador_SGA/>) | Documentação não exige deploy; aplicação SGA externa: [sga-iota.vercel.app](https://sga-iota.vercel.app) |
-| **Aula 07** | Atividade 01 — Box Model e Flexbox | [Demonstrações e README](<Aula_07_Frameworks_CSS/Atividade_01_Box_Model_Flexbox/>) | Página estática; sem URL publicada |
+| **Aula 07** | Atividade 01 — Box Model e Flexbox | [Demonstrações e README](<Aula_07_Frameworks_CSS/Atividade_01_Box_Model_Flexbox/>) | Não se aplica |
 | **Aula 07** | Atividade 02 — Agenda com Tailwind CSS | [Aplicação, evidências e README](<Aula_07_Frameworks_CSS/Atividade_02_Tailwind/>) | [Vercel](https://atividade-02-tailwind.vercel.app) |
 | **Aula 08** | Projeto React — PixelPlay | [Código e README](<Aula_08_Projeto_React/>) | [Vercel](https://aula-08-projetoreact.vercel.app) |
 | **Aula 09** | Projeto React 02 — Mural Descobertas | [Código e README](<Aula_09_Projeto_React_02/>) | [Vercel](https://aula-09-projeto-react-02-sigma.vercel.app) |
@@ -51,7 +51,6 @@ Os endereços abaixo estão registrados nos READMEs locais; não foram revalidad
 | Frontend do Relógio | [Relogio_Frontend](<Aula_04_Consumindo APIs no Front-end/Atividade_02/Relogio_Frontend/>) | Vercel | [https://relogiofrontend.vercel.app](https://relogiofrontend.vercel.app) |
 | API do Gerenciador de Notas | [projeto_notas_api](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_api/>) | Render | [https://projeto-notas-api-vqvg.onrender.com](https://projeto-notas-api-vqvg.onrender.com) (variável front-end: `VITE_API_URL`) |
 | Frontend do Gerenciador de Notas | [projeto_notas_front](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_front/>) | Vercel | [https://projetonotasfront.vercel.app](https://projetonotasfront.vercel.app) |
-| Página Box Model/Flexbox | [Atividade_01_Box_Model_Flexbox](<Aula_07_Frameworks_CSS/Atividade_01_Box_Model_Flexbox/>) | Vercel | inserir após deploy |
 | Agenda Atende+ com Tailwind | [Atividade_02_Tailwind](<Aula_07_Frameworks_CSS/Atividade_02_Tailwind/>) | Vercel | [https://atividade-02-tailwind.vercel.app](https://atividade-02-tailwind.vercel.app) |
 | PixelPlay | [Aula_08_Projeto_React](<Aula_08_Projeto_React/>) | Vercel | [https://aula-08-projetoreact.vercel.app](https://aula-08-projetoreact.vercel.app) |
 | Mural Descobertas | [Aula_09_Projeto_React_02](<Aula_09_Projeto_React_02/>) | Vercel | [https://aula-09-projeto-react-02-sigma.vercel.app](https://aula-09-projeto-react-02-sigma.vercel.app) |
@@ -240,4 +239,4 @@ Utilização do Postman para testes manuais, organização de coleções de requ
 ---
 
 ## 🚀 Conclusão e Entrega das Atividades
-Os deploys das atividades das Aulas 03 (Projetos Vue, Angular e Next.js — publicados por membro do grupo), 04 (Relógio API no Render e Frontend na Vercel), 05 (API de Notas no Render e Frontend na Vercel), 07 (Atividade 02 Tailwind), 08 (PixelPlay), 09 (Mural Descobertas) e Hackathon (Mesa Circular) foram realizados. Os links estão registrados nas tabelas acima e nos READMEs das respectivas atividades. Apenas a Atividade 01 da Aula 07 (Box Model/Flexbox) permanece com deploy pendente.
+Os deploys das atividades das Aulas 03 (Projetos Vue, Angular e Next.js — publicados por membro do grupo), 04 (Relógio API no Render e Frontend na Vercel), 05 (API de Notas no Render e Frontend na Vercel), 07 (Atividade 02 Tailwind), 08 (PixelPlay), 09 (Mural Descobertas) e Hackathon (Mesa Circular) foram realizados. Os links estão registrados nas tabelas acima e nos READMEs das respectivas atividades. A Atividade 01 da Aula 07 (Box Model/Flexbox) é uma página estática e não requer deploy.
