@@ -5,6 +5,10 @@
 
 ---
 
+<img src="https://img.shields.io/badge/Status-Em%20Andamento-success?style=for-the-badge"> <img src="https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5"> <img src="https://img.shields.io/badge/CSS-3-blue?style=for-the-badge&logo=css3"> <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript"> <img src="https://img.shields.io/badge/Git-GitHub-black?style=for-the-badge&logo=github">
+
+---
+
 ## 📚 Visão geral
 Este portfólio reúne os materiais de aula, atividades práticas, projetos e documentação local desenvolvidos para a disciplina de **Frameworks Front-end**. As entregas estão organizadas por aula e incluem instruções para execução sempre que aplicável.
 ---
