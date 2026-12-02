@@ -21,7 +21,7 @@ Os links desta tabela apontam para as cópias e documentos locais deste reposit�
 | **Aula 03** | Projeto 03 — Atendimento hospitalar com Angular | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_03_Angular/>) | Deploy realizado por membro do grupo |
 | **Aula 03** | Projeto 04 — Atendimento hospitalar com Next.js | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_04_Nextjs/>) | Deploy realizado por membro do grupo |
 | **Aula 04** | Atividade 01 — Pesquisa de aplicações que consomem APIs | [Pesquisa em Markdown](<Aula_04_Consumindo APIs no Front-end/Atividade_01.md>) | Não se aplica |
-| **Aula 04** | Atividade 02 — Relógio com API e frontend React | [API, frontend, testes, evidências e instruções](<Aula_04_Consumindo APIs no Front-end/Atividade_02/>) | Frontend: [Vercel](https://relogiofrontend.vercel.app) |
+| **Aula 04** | Atividade 02 — Relógio com API e frontend React | [API, frontend, testes, evidências e instruções](<Aula_04_Consumindo APIs no Front-end/Atividade_02/>) | API: [Render](https://api-relogio.onrender.com) · Frontend: [Vercel](https://relogiofrontend.vercel.app) |
 | **Aula 05** | Gerenciador de Notas — API Express e frontend React | [Código, testes e instruções](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/>) | Frontend: [Vercel](https://projetonotasfront.vercel.app) |
 | **Aula 06** | Projeto Integrador — análise de gestão do SGA | [Documentação local da inspeção SGA](<Aula_06_Projetos_Front-end/Projeto_Integrador_SGA/>) | Documentação não exige deploy; aplicação SGA externa: [sga-iota.vercel.app](https://sga-iota.vercel.app) |
 | **Aula 07** | Atividade 01 — Box Model e Flexbox | [Demonstrações e README](<Aula_07_Frameworks_CSS/Atividade_01_Box_Model_Flexbox/>) | Não se aplica |
@@ -47,8 +47,6 @@ Os endereços abaixo estão registrados nos READMEs locais; não foram revalidad
 
 | Aplicação/serviço | Pasta local | Plataforma indicada | URL |
 | :--- | :--- | :--- | :--- |
-| API do Relógio | [Relogio_API](<Aula_04_Consumindo APIs no Front-end/Atividade_02/Relogio_API/>) | Render | [https://relogio-api.onrender.com](https://relogio-api.onrender.com) (variável front-end: `VITE_CLOCK_API_URL`) |
-| Frontend do Relógio | [Relogio_Frontend](<Aula_04_Consumindo APIs no Front-end/Atividade_02/Relogio_Frontend/>) | Vercel | [https://relogiofrontend.vercel.app](https://relogiofrontend.vercel.app) |
 | API do Gerenciador de Notas | [projeto_notas_api](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_api/>) | Render | [https://projeto-notas-api-vqvg.onrender.com](https://projeto-notas-api-vqvg.onrender.com) (variável front-end: `VITE_API_URL`) |
 | Frontend do Gerenciador de Notas | [projeto_notas_front](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_front/>) | Vercel | [https://projetonotasfront.vercel.app](https://projetonotasfront.vercel.app) |
 | Agenda Atende+ com Tailwind | [Atividade_02_Tailwind](<Aula_07_Frameworks_CSS/Atividade_02_Tailwind/>) | Vercel | [https://atividade-02-tailwind.vercel.app](https://atividade-02-tailwind.vercel.app) |
@@ -58,7 +56,7 @@ Os endereços abaixo estão registrados nos READMEs locais; não foram revalidad
 
 > **Observação sobre as APIs no Render (plano gratuito):** As instâncias podem hibernar por inatividade. A primeira requisição após um período ocioso pode demorar cerca de 50 segundos ou mais para responder (cold start).
 
-Os deploys pendentes identificados estão listados na tabela acima.
+Os deploys pendentes restantes estão listados na tabela acima.
 
 ### Hackathon — Mesa Circular
 
