@@ -20,14 +20,14 @@ A API fica dispon√≠vel em `http://localhost:4321`. O arquivo `data/notes.json` √
 ### Frontend
 
 ```bash
-cd projeto_notas_front/projeto_notas_front
+cd projeto_notas_front
 npm ci
 npm run lint
 npm run build
 npm run dev
 ```
 
-O Vite abre em `http://localhost:5173` e consulta `http://localhost:4321/api/notes`. Para apontar o frontend para outra API, defina `VITE_API_URL` com a URL base da API (ex: `https://projeto-notas-api-vqvg.onrender.com`); o frontend normaliza automaticamente para `/api/notes`. Consulte [`.env.example`](./projeto_notas_front/projeto_notas_front/.env.example).
+O Vite abre em `http://localhost:5173` e consulta `http://localhost:4321/api/notes`. Para apontar o frontend para outra API, defina `VITE_API_URL` com a URL base da API (ex: `https://projeto-notas-api-vqvg.onrender.com`); o frontend normaliza automaticamente para `/api/notes`. Consulte [`.env.example`](./projeto_notas_front/.env.example).
 
 ## Rotas da API
 
