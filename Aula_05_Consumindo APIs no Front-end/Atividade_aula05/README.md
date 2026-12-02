@@ -27,7 +27,7 @@ npm run build
 npm run dev
 ```
 
-O Vite abre em `http://localhost:5173` e consulta `http://localhost:4321/api/notes`. Para apontar o frontend para outra API, defina `VITE_API_URL` com a URL completa da rota de coleção; consulte [`.env.example`](./projeto_notas_front/projeto_notas_front/.env.example).
+O Vite abre em `http://localhost:5173` e consulta `http://localhost:4321/api/notes`. Para apontar o frontend para outra API, defina `VITE_API_URL` com a URL base da API (ex: `https://projeto-notas-api-vqvg.onrender.com`); o frontend normaliza automaticamente para `/api/notes`. Consulte [`.env.example`](./projeto_notas_front/projeto_notas_front/.env.example).
 
 ## Rotas da API
 
@@ -53,14 +53,13 @@ npm test
 
 Para validar as rotas manualmente, importe [`postman/notes-api.postman_collection.json`](./postman/notes-api.postman_collection.json) no Postman. A variável `baseUrl` já aponta para a API local. Execute os requests na ordem da coleção: o teste de criação grava o ID usado nas chamadas de consulta, atualização e exclusão.
 
-## Publicação manual — checklist pendente
+## Publicação — links de produção
 
-Os repositórios e deploys não foram criados nesta etapa. Quando fizer a publicação manual, preencha os links abaixo e configure `CORS_ORIGINS` na API com a origem pública do frontend e `VITE_API_URL` no build do frontend com a rota HTTPS `/api/notes` da API.
+Os deploys foram realizados e estão operacionais:
 
-- [ ] Repositório GitHub da API: **inserir link após publicação**
-- [ ] Serviço da API no Render: **inserir link após deploy**
-- [ ] Repositório GitHub do frontend: **inserir link após publicação**
-- [ ] Aplicação do frontend na Vercel: **inserir link após deploy**
-- [ ] Capturas dos painéis do Render e da Vercel: **adicionar após deploy**
+- **API (Render):** https://projeto-notas-api-vqvg.onrender.com
+- **Frontend (Vercel):** https://projetonotasfront.vercel.app
+
+A API aceita automaticamente qualquer domínio `*.vercel.app` para CORS. Configure `CORS_ORIGINS` na API apenas se precisar restringir a origens específicas.
 
 > A API usa um arquivo JSON local. O filesystem de serviços de hospedagem pode ser efêmero; confirme a política de persistência do serviço antes de usar os dados como armazenamento permanente.

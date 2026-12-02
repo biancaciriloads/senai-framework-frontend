@@ -11,28 +11,29 @@ npm install
 npm run dev
 ```
 
-O endpoint principal fica em `http://localhost:4320/`; a rota `GET /health` informa se o serviço está disponível. Para executar os testes automatizados:
+O endpoint principal fica em `http://localhost:4320/`; as rotas `GET /data-hora` (compatível com o frontend) e `GET /health` informam se o serviço está disponível. Para executar os testes automatizados:
 
 ```bash
 npm test
 ```
 
-## Resposta de `GET /`
+## Resposta de `GET /data-hora`
 
 ```json
 {
-  "dateTime": "2026-01-31T12:34:56.789Z",
-  "date": "31/01/2026",
-  "time": "09:34:56",
-  "timeZone": "America/Sao_Paulo",
-  "status": "API do relógio funcionando!"
+  "dataHora": "2026-01-31T12:34:56.789Z",
+  "data": "31/01/2026",
+  "hora": "09:34:56",
+  "fusoHorario": "America/Sao_Paulo"
 }
 ```
 
-O campo `dateTime` é um timestamp ISO 8601 em UTC; `date` e `time` são apresentados no fuso de São Paulo.
+O campo `dataHora` é um timestamp ISO 8601 em UTC; `data` e `hora` são apresentados no fuso de São Paulo.
 
 ## Configuração de CORS e deploy
 
-Por padrão, a API aceita o frontend local em `http://localhost:5173`. No Render, configure `FRONTEND_ORIGINS` com uma lista separada por vírgulas contendo a origem publicada do frontend, sem barra final. O Render fornece a variável `PORT`; localmente, o servidor usa a porta `4320`.
+Por padrão, a API aceita o frontend local em `http://localhost:5173` e **qualquer domínio `*.vercel.app`** (previews e produção). No Render, configure `FRONTEND_ORIGINS` com uma lista separada por vírgulas contendo a origem publicada do frontend, sem barra final. O Render fornece a variável `PORT`; localmente, o servidor usa a porta `4320`.
 
-O deploy ainda precisa ser feito na conta Render do responsável pela entrega. Não são incluídos tokens, credenciais ou URLs de serviços inexistentes.
+**Deploy em produção:**
+- API (Render): https://api-relogio.onrender.com
+- Frontend (Vercel): https://relogiofrontend.vercel.app

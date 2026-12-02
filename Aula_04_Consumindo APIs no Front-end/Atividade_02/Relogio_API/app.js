@@ -7,12 +7,21 @@ const allowedOrigins = (process.env.FRONTEND_ORIGINS ?? "http://localhost:5173")
   .map((origin) => origin.trim())
   .filter(Boolean);
 
+function isVercelPreview(origin) {
+  try {
+    const url = new URL(origin);
+    return url.hostname.endsWith(".vercel.app");
+  } catch {
+    return false;
+  }
+}
+
 export const app = express();
 
 app.use(
   cors({
     origin(origin, callback) {
-      if (!origin || allowedOrigins.includes(origin)) {
+      if (!origin || allowedOrigins.includes(origin) || isVercelPreview(origin)) {
         callback(null, true);
         return;
       }
@@ -37,6 +46,23 @@ app.get("/", (_request, response) => {
     }).format(now),
     timeZone,
     status: "API do relógio funcionando!",
+  });
+});
+
+app.get("/data-hora", (_request, response) => {
+  const now = new Date();
+
+  response.json({
+    dataHora: now.toISOString(),
+    data: new Intl.DateTimeFormat("pt-BR", { timeZone }).format(now),
+    hora: new Intl.DateTimeFormat("pt-BR", {
+      timeZone,
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: false,
+    }).format(now),
+    fusoHorario: timeZone,
   });
 });
 

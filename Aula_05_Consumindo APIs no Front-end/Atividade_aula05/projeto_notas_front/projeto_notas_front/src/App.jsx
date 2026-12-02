@@ -3,7 +3,12 @@ import './App.css';
 import NoteCard from './components/NoteCard.jsx';
 import NoteForm from './components/NoteForm.jsx';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:4321/api/notes';
+const rawApiUrl = (import.meta.env.VITE_API_URL ?? 'http://localhost:4321/api/notes')
+  .trim()
+  .replace(/\/+$/, '');
+
+// Normalize API URL: if it ends with /api/notes, use as-is; otherwise append /api/notes
+const API_URL = rawApiUrl.endsWith('/api/notes') ? rawApiUrl : `${rawApiUrl}/api/notes`;
 
 async function requestNotes(url, options = {}) {
   const response = await fetch(url, {

@@ -9,6 +9,15 @@ const defaultOrigins = [
   'http://127.0.0.1:4173',
 ];
 
+function isVercelPreview(origin) {
+  try {
+    const url = new URL(origin);
+    return url.hostname.endsWith('.vercel.app');
+  } catch {
+    return false;
+  }
+}
+
 function parseNote(body) {
   const titulo = typeof body?.titulo === 'string' ? body.titulo.trim() : '';
   const texto = typeof body?.texto === 'string' ? body.texto.trim() : '';
@@ -32,7 +41,11 @@ export function createApp({
 
   app.use(cors({
     origin(origin, callback) {
-      callback(null, !origin || allowedOrigins.includes(origin));
+      if (!origin || allowedOrigins.includes(origin) || isVercelPreview(origin)) {
+        callback(null, true);
+        return;
+      }
+      callback(new Error('Origem não autorizada pelo CORS.'));
     },
   }));
   app.use(express.json({ limit: '10kb' }));

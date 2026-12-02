@@ -23,4 +23,8 @@ O comando `npm run build` valida os tipos TypeScript e cria os arquivos de produ
 
 Publique o conteúdo desta pasta em um repositório próprio e importe-o na Vercel como aplicação Vite. Defina `VITE_CLOCK_API_URL` como a URL HTTPS pública da API no Render e use o build `npm run build`. Configure a variável antes de gerar o deploy; variáveis `VITE_` são incorporadas ao frontend durante o build.
 
-O endereço publicado precisa ser informado à API através de `FRONTEND_ORIGINS` no Render para permitir a comunicação CORS. O deploy e o repositório remoto ainda não foram criados.
+O endereço publicado precisa ser informado à API através de `FRONTEND_ORIGINS` no Render para permitir a comunicação CORS. A API aceita automaticamente qualquer domínio `*.vercel.app`.
+
+**Deploy em produção:**
+- Frontend (Vercel): https://relogiofrontend.vercel.app
+- API (Render): https://api-relogio.onrender.com
