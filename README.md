@@ -22,7 +22,7 @@ Os links desta tabela apontam para as cópias e documentos locais deste reposit�
 | **Aula 03** | Projeto 04 — Atendimento hospitalar com Next.js | [Código e README](<Aula_03_Projetos com Frameworks Front-end/Projeto_04_Nextjs/>) | Deploy realizado por membro do grupo |
 | **Aula 04** | Atividade 01 — Pesquisa de aplicações que consomem APIs | [Pesquisa em Markdown](<Aula_04_Consumindo APIs no Front-end/Atividade_01.md>) | Não se aplica |
 | **Aula 04** | Atividade 02 — Relógio com API e frontend React | [API, frontend, testes, evidências e instruções](<Aula_04_Consumindo APIs no Front-end/Atividade_02/>) | API: [Render](https://api-relogio.onrender.com) · Frontend: [Vercel](https://relogiofrontend.vercel.app) |
-| **Aula 05** | Gerenciador de Notas — API Express e frontend React | [Código, testes e instruções](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/>) | API: [Render](https://projeto-notas-api-vqvg.onrender.com) · Frontend: [Vercel](https://projeto-notas-front.vercel.app) |
+| **Aula 05** | Gerenciador de Notas — API Express e frontend React | [Código, testes e instruções](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/>) | Pendente
 | **Aula 06** | Projeto Integrador — análise de gestão do SGA | [Documentação local da inspeção SGA](<Aula_06_Projetos_Front-end/Projeto_Integrador_SGA/>) | Documentação não exige deploy; aplicação SGA externa: [sga-iota.vercel.app](https://sga-iota.vercel.app) |
 | **Aula 07** | Atividade 01 — Box Model e Flexbox | [Demonstrações e README](<Aula_07_Frameworks_CSS/Atividade_01_Box_Model_Flexbox/>) | Não se aplica |
 | **Aula 07** | Atividade 02 — Agenda com Tailwind CSS | [Aplicação, evidências e README](<Aula_07_Frameworks_CSS/Atividade_02_Tailwind/>) | [Vercel](https://atividade-02-tailwind.vercel.app) |
@@ -42,18 +42,6 @@ Os endereços abaixo estão registrados nos READMEs locais; não foram revalidad
 | Estética Academy (Quiz) | [biancaciriloads/projeto-react-01](https://github.com/biancaciriloads/projeto-react-01) | [Aula 02](<Aula_02_Configuração do Ambiente de Desenvolvimento/Atividade_01_Projeto_React/>) | [Vercel](https://projeto-react-01-three.vercel.app/) |
 | Projeto Integrador SGA (externo) | [edilainesolde/SGA](https://github.com/edilainesolde/SGA) | [Documentação local](<Aula_06_Projetos_Front-end/Projeto_Integrador_SGA/>) | [Vercel](https://sga-iota.vercel.app/) — não é deploy desta cópia |
 | Hackathon — Mesa Circular | [biancaciriloads/senai-framework-frontend](https://github.com/biancaciriloads/senai-framework-frontend) · Referência: [guibuenoc/hackthon-frameworks](https://github.com/guibuenoc/hackthon-frameworks) | [Hackathon_Conecta_Sobras](<Hackathon_Conecta_Sobras/>) | [Vercel](https://hackathon-conecta-sobras.vercel.app) |
-
-### Deploys pendentes ou incompletos
-
-| Aplicação/serviço | Pasta local | Plataforma indicada | URL |
-| :--- | :--- | :--- | :--- |
-| API do Gerenciador de Notas | [projeto_notas_api](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_api/>) | Render | [https://projeto-notas-api-vqvg.onrender.com](https://projeto-notas-api-vqvg.onrender.com) (variável front-end: `VITE_API_URL`) |
-| Frontend do Gerenciador de Notas | [projeto_notas_front](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_front/>) | Vercel | [https://projeto-notas-front.vercel.app](https://projeto-notas-front.vercel.app) |
-| Hackathon — Mesa Circular | [Aplicação React/Vite SPA](<Hackathon_Conecta_Sobras/>) | Vercel | [https://hackathon-conecta-sobras.vercel.app](https://hackathon-conecta-sobras.vercel.app) |
-
-> **Observação sobre as APIs no Render (plano gratuito):** As instâncias podem hibernar por inatividade. A primeira requisição após um período ocioso pode demorar cerca de 50 segundos ou mais para responder (cold start).
-
-Os deploys pendentes restantes estão listados na tabela acima.
 
 ### Hackathon — Mesa Circular
 
