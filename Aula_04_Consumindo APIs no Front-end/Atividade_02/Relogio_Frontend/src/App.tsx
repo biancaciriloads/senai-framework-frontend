@@ -7,9 +7,45 @@ interface ClockResponse {
   timeZone: string;
 }
 
+const BRAZIL_TIMEZONE = "America/Sao_Paulo";
 const apiUrl = (import.meta.env.VITE_CLOCK_API_URL ?? "http://localhost:4320")
   .trim()
   .replace(/\/+$/, "");
+
+function formatTimeInBrazil(isoString: string): string {
+  try {
+    const date = new Date(isoString);
+    if (Number.isNaN(date.getTime())) {
+      throw new Error("Invalid date");
+    }
+    return new Intl.DateTimeFormat("pt-BR", {
+      timeZone: BRAZIL_TIMEZONE,
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: false,
+    }).format(date);
+  } catch {
+    return "—:—:—";
+  }
+}
+
+function formatDateInBrazil(isoString: string): string {
+  try {
+    const date = new Date(isoString);
+    if (Number.isNaN(date.getTime())) {
+      throw new Error("Invalid date");
+    }
+    return new Intl.DateTimeFormat("pt-BR", {
+      timeZone: BRAZIL_TIMEZONE,
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+    }).format(date);
+  } catch {
+    return "—/—/——";
+  }
+}
 
 function isClockResponse(value: unknown): value is ClockResponse {
   if (typeof value !== "object" || value === null) {
@@ -147,9 +183,9 @@ function App() {
             {clock ? (
               <>
                 <time className="time-value" dateTime={clock.dateTime}>
-                  {clock.time}
+                  {formatTimeInBrazil(clock.dateTime)}
                 </time>
-                <p className="date-value">{clock.date}</p>
+                <p className="date-value">{formatDateInBrazil(clock.dateTime)}</p>
               </>
             ) : (
               <p className="time-placeholder">
@@ -177,7 +213,7 @@ function App() {
 
         <footer className="card-footer">
           <span>Fonte: API própria · Express.js</span>
-          <span>Fuso: {clock?.timeZone ?? "America/Sao_Paulo"}</span>
+          <span>Fuso: {BRAZIL_TIMEZONE}</span>
         </footer>
       </section>
       <p className="page-caption">ATIVIDADE 02 · CONSUMINDO APIs NO FRONT-END</p>
