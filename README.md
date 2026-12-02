@@ -49,9 +49,6 @@ Os endereços abaixo estão registrados nos READMEs locais; não foram revalidad
 | :--- | :--- | :--- | :--- |
 | API do Gerenciador de Notas | [projeto_notas_api](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_api/>) | Render | [https://projeto-notas-api-vqvg.onrender.com](https://projeto-notas-api-vqvg.onrender.com) (variável front-end: `VITE_API_URL`) |
 | Frontend do Gerenciador de Notas | [projeto_notas_front](<Aula_05_Consumindo APIs no Front-end/Atividade_aula05/projeto_notas_front/>) | Vercel | [https://projeto-notas-front.vercel.app](https://projeto-notas-front.vercel.app) |
-| Agenda Atende+ com Tailwind | [Atividade_02_Tailwind](<Aula_07_Frameworks_CSS/Atividade_02_Tailwind/>) | Vercel | [https://atividade-02-tailwind.vercel.app](https://atividade-02-tailwind.vercel.app) |
-| PixelPlay | [Aula_08_Projeto_React](<Aula_08_Projeto_React/>) | Vercel | [https://aula-08-projetoreact.vercel.app](https://aula-08-projetoreact.vercel.app) |
-| Mural Descobertas | [Aula_09_Projeto_React_02](<Aula_09_Projeto_React_02/>) | Vercel | [https://aula-09-projeto-react-02-sigma.vercel.app](https://aula-09-projeto-react-02-sigma.vercel.app) |
 | Hackathon — Mesa Circular | [Aplicação React/Vite SPA](<Hackathon_Conecta_Sobras/>) | Vercel | [https://hackathon-conecta-sobras.vercel.app](https://hackathon-conecta-sobras.vercel.app) |
 
 > **Observação sobre as APIs no Render (plano gratuito):** As instâncias podem hibernar por inatividade. A primeira requisição após um período ocioso pode demorar cerca de 50 segundos ou mais para responder (cold start).
