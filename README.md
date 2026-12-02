@@ -36,17 +36,6 @@ Os links desta tabela apontam para as cópias e documentos locais deste reposit�
 
 > **Nota sobre os projetos colaborativos da Aula 03:** Os projetos Vue, Angular e Next.js da Aula 03 foram desenvolvidos em equipe e publicados na Vercel pelo integrante responsável pelo repositório original do grupo. As cópias locais neste repositório servem como referência e documentação.
 
-### Links de publicação encontrados
-
-Os endereços abaixo estão registrados nos READMEs locais; não foram revalidados nesta atualização.
-
-| Aplicação | Repositório | Pasta local | Deploy registrado |
-| :--- | :--- | :--- | :--- |
-| Jogo de Adivinhação | [biancaciriloads/senai-projeto-vanilla-js](https://github.com/biancaciriloads/senai-projeto-vanilla-js) | [Aula 01](<Aula_01_Apresentação da Disciplina e Contextualização/Atividade_01_VanillaJS/>) | [Vercel](https://senai-projeto-vanilla-js-rho.vercel.app/) |
-| Estética Academy (Quiz) | [biancaciriloads/projeto-react-01](https://github.com/biancaciriloads/projeto-react-01) | [Aula 02](<Aula_02_Configuração do Ambiente de Desenvolvimento/Atividade_01_Projeto_React/>) | [Vercel](https://projeto-react-01-three.vercel.app/) |
-| Projeto Integrador SGA (externo) | [edilainesolde/SGA](https://github.com/edilainesolde/SGA) | [Documentação local](<Aula_06_Projetos_Front-end/Projeto_Integrador_SGA/>) | [Vercel](https://sga-iota.vercel.app/) — não é deploy desta cópia |
-| Hackathon — Mesa Circular | [biancaciriloads/senai-framework-frontend](https://github.com/biancaciriloads/senai-framework-frontend) · Referência: [guibuenoc/hackthon-frameworks](https://github.com/guibuenoc/hackthon-frameworks) | [Hackathon_Conecta_Sobras](<Hackathon_Conecta_Sobras/>) | [Vercel](https://hackathon-conecta-sobras.vercel.app) |
-
 ### Hackathon — Mesa Circular
 
 A aplicação local foi organizada em [Hackathon_Conecta_Sobras](<Hackathon_Conecta_Sobras/>), com a [documentação de execução e escopo](<Hackathon_Conecta_Sobras/README.md>) e o [roteiro de demonstração](<Hackathon_Conecta_Sobras/ROTEIRO.md>). A referência [guibuenoc/hackthon-frameworks](https://github.com/guibuenoc/hackthon-frameworks) e o SGA foram consultados apenas para leitura; nenhum repositório externo foi alterado. O deploy foi realizado na Vercel: [https://hackathon-conecta-sobras.vercel.app](https://hackathon-conecta-sobras.vercel.app).
