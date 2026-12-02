@@ -5,7 +5,6 @@ interface ClockResponse {
   date: string;
   time: string;
   timeZone: string;
-  status: string;
 }
 
 const apiUrl = (import.meta.env.VITE_CLOCK_API_URL ?? "http://localhost:4320")
@@ -17,15 +16,53 @@ function isClockResponse(value: unknown): value is ClockResponse {
     return false;
   }
 
-  const clock = value as Record<string, unknown>;
+  const payload = value as Record<string, unknown>;
+  const dateTime =
+    typeof payload.dataHora === "string"
+      ? payload.dataHora
+      : typeof payload.dateTime === "string"
+      ? payload.dateTime
+      : undefined;
+  const date =
+    typeof payload.data === "string"
+      ? payload.data
+      : typeof payload.date === "string"
+      ? payload.date
+      : undefined;
+  const time =
+    typeof payload.hora === "string"
+      ? payload.hora
+      : typeof payload.time === "string"
+      ? payload.time
+      : undefined;
+  const timeZone =
+    typeof payload.fusoHorario === "string"
+      ? payload.fusoHorario
+      : typeof payload.timeZone === "string"
+      ? payload.timeZone
+      : undefined;
+
   return (
-    typeof clock.dateTime === "string" &&
-    typeof clock.date === "string" &&
-    typeof clock.time === "string" &&
-    typeof clock.timeZone === "string" &&
-    typeof clock.status === "string" &&
-    !Number.isNaN(Date.parse(clock.dateTime))
+    typeof dateTime === "string" &&
+    typeof date === "string" &&
+    typeof time === "string" &&
+    typeof timeZone === "string" &&
+    !Number.isNaN(Date.parse(dateTime))
   );
+}
+
+function normalizeClockResponse(value: unknown): ClockResponse | null {
+  if (!isClockResponse(value)) {
+    return null;
+  }
+
+  const payload = value as unknown as Record<string, unknown>;
+  return {
+    dateTime: String(payload.dataHora ?? payload.dateTime),
+    date: String(payload.data ?? payload.date),
+    time: String(payload.hora ?? payload.time),
+    timeZone: String(payload.fusoHorario ?? payload.timeZone),
+  };
 }
 
 function App() {
@@ -42,7 +79,7 @@ function App() {
     setIsLoading(true);
 
     try {
-      const response = await fetch(`${apiUrl}/`, {
+      const response = await fetch(`${apiUrl}/data-hora`, {
         signal: controller.signal,
       });
       if (!response.ok) {
@@ -50,11 +87,12 @@ function App() {
       }
 
       const data: unknown = await response.json();
-      if (!isClockResponse(data)) {
+      const normalized = normalizeClockResponse(data);
+      if (!normalized) {
         throw new Error("A resposta da API não tem o formato esperado.");
       }
 
-      setClock(data);
+      setClock(normalized);
     } catch (requestError) {
       if (controller.signal.aborted) {
         return;
@@ -75,10 +113,7 @@ function App() {
 
   useEffect(() => {
     void loadClock();
-    const intervalId = window.setInterval(
-      () => void loadClock(),
-      30_000,
-    );
+    const intervalId = window.setInterval(() => void loadClock(), 30_000);
 
     return () => {
       window.clearInterval(intervalId);
@@ -118,7 +153,7 @@ function App() {
               </>
             ) : (
               <p className="time-placeholder">
-                {isLoading ? "Consultando..." : "Horário indisponível"}
+                {isLoading ? "A consultar..." : "Horário indisponível"}
               </p>
             )}
           </div>
