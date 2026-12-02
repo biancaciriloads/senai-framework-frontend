@@ -58,7 +58,7 @@ Para validar as rotas manualmente, importe [`postman/notes-api.postman_collectio
 Os deploys foram realizados e estão operacionais:
 
 - **API (Render):** https://projeto-notas-api-vqvg.onrender.com
-- **Frontend (Vercel):** https://projetonotasfront.vercel.app
+- **Frontend (Vercel):** https://projeto-notas-front.vercel.app
 
 A API aceita automaticamente qualquer domínio `*.vercel.app` para CORS. Configure `CORS_ORIGINS` na API apenas se precisar restringir a origens específicas.
 

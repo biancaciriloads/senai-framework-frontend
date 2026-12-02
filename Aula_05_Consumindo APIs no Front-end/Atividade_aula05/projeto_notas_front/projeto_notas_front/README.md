@@ -22,5 +22,5 @@ As instruções completas da atividade, da API e da collection Postman estão no
 
 ## Deploy em produção
 
-- Frontend (Vercel): https://projetonotasfront.vercel.app
+- Frontend (Vercel): https://projeto-notas-front.vercel.app
 - API (Render): https://projeto-notas-api-vqvg.onrender.com
